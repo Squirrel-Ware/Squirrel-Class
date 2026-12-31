@@ -1,4 +1,6 @@
-
+<p align="center">
+  <img src="icon.png" width="160" alt="Squirrel Class">
+</p>
 # 🐿️ Squirrel Class
 
 ![Version](https://img.shields.io/github/v/release/Squirrel-Ware/squirrel-class)
