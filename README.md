@@ -11,7 +11,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/github/v/release/Squirrel-Ware/squirrel-class?include_prereleases&style=flat-square" alt="Version">
-  <img src="https://img.shields.io/github/downloads/Squirrel-Ware/squirrel-class/total?style=flat-square" alt="Downloads">
+  <img src="https://img.shields.io/github/downloads/Squirrel-Ware/Squirrel-Class/total?style=flat-square&color=2ea44f&cacheSeconds=3600" alt="Downloads">
   <img src="https://img.shields.io/badge/Platform-Windows%20%7C%20Android-blue?style=flat-square" alt="Platform">
   <img src="https://img.shields.io/badge/Engine-Rust-orange?style=flat-square" alt="Rust">
 </p>
