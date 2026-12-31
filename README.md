@@ -1,16 +1,40 @@
+
 <p align="center">
   <img src="icon.png" width="160" alt="Squirrel Class">
 </p>
-# 🐿️ Squirrel Class
 
-![Version](https://img.shields.io/github/v/release/Squirrel-Ware/squirrel-class)
-![Downloads](https://img.shields.io/github/downloads/Squirrel-Ware/squirrel-class/total)
-![Platform](https://img.shields.io/badge/Platform-Windows%20%7C%20Android-blue)
-![Language](https://img.shields.io/badge/Engine-Rust-orange)
+<h1 align="center">Squirrel Class</h1>
 
-Squirrel Class is a fast and lightweight Adobe Connect recording downloader and converter for Windows and Android, developed by Squirrel-Ware.
+<p align="center">
+  <strong>Fast, lightweight and efficient.</strong>
+</p>
 
-Designed for students who want to save and watch their authorized classroom recordings offline with minimal resource usage.
+<p align="center">
+  <img src="https://img.shields.io/github/v/release/Squirrel-Ware/squirrel-class?include_prereleases&style=flat-square" alt="Version">
+  <img src="https://img.shields.io/github/downloads/Squirrel-Ware/squirrel-class/total?style=flat-square" alt="Downloads">
+  <img src="https://img.shields.io/badge/Platform-Windows%20%7C%20Android-blue?style=flat-square" alt="Platform">
+  <img src="https://img.shields.io/badge/Engine-Rust-orange?style=flat-square" alt="Rust">
+</p>
+
+<p align="center">
+  A fast and lightweight Adobe Connect recording downloader and converter for Windows and Android.
+</p>
+
+<p align="center">
+  Developed by <a href="https://github.com/Squirrel-Ware">Squirrel-Ware</a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Squirrel-Ware/squirrel-class/releases">Download</a>
+  ·
+  <a href="https://github.com/Squirrel-Ware/squirrel-class/issues">Report a Bug</a>
+  ·
+  <a href="https://t.me/Squirrel_Ware">Telegram</a>
+</p>
+
+---
+
+
 
 ## Features
 
