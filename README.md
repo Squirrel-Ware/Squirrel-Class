@@ -9,12 +9,17 @@
   <strong>Fast, lightweight and efficient.</strong>
 </p>
 
+
 <p align="center">
-  <img src="https://img.shields.io/github/v/release/Squirrel-Ware/squirrel-class?include_prereleases&style=flat-square" alt="Version">
-  <img src="https://img.shields.io/github/downloads/Squirrel-Ware/Squirrel-Class/total?style=flat-square&color=2ea44f&cacheSeconds=3600" alt="Downloads">
-  <img src="https://img.shields.io/badge/Platform-Windows%20%7C%20Android-blue?style=flat-square" alt="Platform">
-  <img src="https://img.shields.io/badge/Engine-Rust-orange?style=flat-square" alt="Rust">
+  <img src="https://img.shields.io/github/v/release/Squirrel-Ware/Squirrel-Class?style=flat-square&color=2ea44f">
+  <img src="https://img.shields.io/github/downloads/Squirrel-Ware/Squirrel-Class/total?style=flat-square&color=2ea44f">
+  <img src="https://img.shields.io/badge/Platform-Windows%20%7C%20Android-blue?style=flat-square">
+  <img src="https://img.shields.io/badge/Engine-Rust-orange?style=flat-square">
+  <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D4?style=flat-square">
+  <img src="https://img.shields.io/badge/Android-8.0%2B-3DDC84?style=flat-square">
+  <img src="https://img.shields.io/badge/Price-Free-brightgreen?style=flat-square">
 </p>
+
 
 <p align="center">
   A fast and lightweight Adobe Connect recording downloader and converter for Windows and Android.
