@@ -58,22 +58,23 @@
 - Persian user interface
 - Windows and Android support
 
+
 ## Download
 
 ### Windows
 
 | Edition | Download |
 | --- | --- |
-| Offline Installer (x64) | [Download](https://github.com/Squirrel-Ware/squirrel-class/releases/latest/download/Squirrel-Class-1.0.1-Setup-x64.exe) |
-| Portable (x64) | [Download](https://github.com/Squirrel-Ware/squirrel-class/releases/latest/download/Squirrel-Class-1.0.1-Portable-x64.exe) |
+| Offline Installer (x64) | [Download](https://github.com/Squirrel-Ware/Squirrel-Class/releases/download/v1.0.1/Squirrel-Class-1.0.1-Setup-x64.exe) |
+| Portable (x64) | [Download](https://github.com/Squirrel-Ware/Squirrel-Class/releases/download/v1.0.1/Squirrel-Class-1.0.1-Portable-x64.exe) |
 
 ### Android
 
 | Edition | Download |
 | --- | --- |
-| Universal APK | [Download](https://github.com/Squirrel-Ware/squirrel-class/releases/latest/download/Squirrel-Class-1.0.1-Universal.apk) |
+| Universal APK | [Download](https://github.com/Squirrel-Ware/Squirrel-Class/releases/download/v1.0.1/Squirrel-Class-1.0.1-Universal.apk) |
 
-[View all releases](https://github.com/Squirrel-Ware/squirrel-class/releases)
+[View all releases](https://github.com/Squirrel-Ware/Squirrel-Class/releases)
 
 ## System Requirements
 
